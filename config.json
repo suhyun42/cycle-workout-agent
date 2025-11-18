@@ -1,0 +1,31 @@
+{
+  "cycle_length_days": 28,
+  "last_period_start": "2025-11-10",
+
+  "home_workouts": {
+    "low": [
+      "30-min easy walk or light yoga video at home",
+      "20-min mobility + stretching flow"
+    ],
+    "medium": [
+      "30-min bodyweight strength circuit (squats, lunges, pushups, core)",
+      "25-min light jog + 5-min stretch"
+    ],
+    "high": [
+      "30-min interval run (1-min fast, 2-min easy x8-10)",
+      "30-min EMOM: squats, pushups, burpees, plank"
+    ]
+  },
+
+  "food_guidelines": {
+    "pre": {
+      "low": "Optional: small snack if hungry (e.g., half a banana or a few berries). Hydrate with water.",
+      "medium": "30-60 min before: small carbs + a bit of protein (e.g., half a banana + spoon of peanut butter). Water or electrolytes.",
+      "high": "60 min before: carb-focused snack (toast with jam or banana) + water/electrolytes."
+    },
+    "post": {
+      "all": "Within 1-2 hours: balanced meal with protein, carbs, and some healthy fats (e.g., eggs + toast + avocado). Keep hydrating."
+    },
+    "protein_shake": "Have your protein shake within 30-60 minutes after your workout, ideally paired with some carbs (e.g., fruit, toast)."
+  }
+}
